@@ -12,5 +12,4 @@ public class Clock {
     static public void showTime() {
         System.out.println("Текущее время: " + LocalDateTime.now());
     }
-
 }

@@ -16,3 +16,4 @@ public class MainRockPaperScissors {
         GameRockPaperScissors.game(scan);
     }
 }
+

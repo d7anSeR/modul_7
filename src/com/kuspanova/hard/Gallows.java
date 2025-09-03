@@ -54,3 +54,4 @@ public class Gallows {
         return maxMistakes;
     }
 }
+

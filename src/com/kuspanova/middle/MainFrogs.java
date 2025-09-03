@@ -38,3 +38,4 @@ public class MainFrogs {
                 + ", второй игрок - " + secondFrog.getJumpCount());
     }
 }
+

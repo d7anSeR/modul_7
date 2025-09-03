@@ -45,4 +45,3 @@ public class Player {
         return !cards.isEmpty();
     }
 }
-

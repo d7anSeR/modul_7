@@ -11,6 +11,7 @@ public class MainGallows {
 
         Gallows gallows = new Gallows(word);
 
+
         while (true) {
             System.out.println("\nСлово: " + gallows.getMaskedWord());
             System.out.println("Ошибок: " + gallows.getMistakes() + "/" + gallows.getMaxMistakes());
