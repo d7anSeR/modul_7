@@ -1,4 +1,6 @@
-package com.kuspanova.middle;
+package com.kuspanova.middle.middle3;
+
+import com.kuspanova.middle.middle2.PlayerGuess;
 
 import java.util.Scanner;
 

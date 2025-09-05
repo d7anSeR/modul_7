@@ -1,4 +1,4 @@
-package com.kuspanova.middle;
+package com.kuspanova.middle.middle3;
 
 import java.util.Scanner;
 

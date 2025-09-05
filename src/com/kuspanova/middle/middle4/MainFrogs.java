@@ -1,4 +1,4 @@
-package com.kuspanova.middle;
+package com.kuspanova.middle.middle4;
 
 public class MainFrogs {
     public static void main(String[] args) {

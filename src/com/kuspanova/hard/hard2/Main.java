@@ -1,4 +1,4 @@
-package com.kuspanova.hard;
+package com.kuspanova.hard.hard2;
 
 public class Main {
     public static void main(String[] args) {

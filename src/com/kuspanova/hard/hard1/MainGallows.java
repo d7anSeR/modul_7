@@ -1,4 +1,4 @@
-package com.kuspanova.hard;
+package com.kuspanova.hard.hard1;
 
 import java.util.Scanner;
 

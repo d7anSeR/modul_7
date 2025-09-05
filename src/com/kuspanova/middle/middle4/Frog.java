@@ -1,4 +1,4 @@
-package com.kuspanova.middle;
+package com.kuspanova.middle.middle4;
 
 public class Frog {
     private int jumpCount = 0;

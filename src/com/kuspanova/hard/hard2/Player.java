@@ -1,4 +1,4 @@
-package com.kuspanova.hard;
+package com.kuspanova.hard.hard2;
 
 import java.util.ArrayList;
 import java.util.Collections;

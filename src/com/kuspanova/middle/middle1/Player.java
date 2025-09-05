@@ -1,4 +1,4 @@
-package com.kuspanova.middle;
+package com.kuspanova.middle.middle1;
 
 public class Player {
     private int winCounter = 0;

@@ -1,4 +1,4 @@
-package com.kuspanova.hard;
+package com.kuspanova.hard.hard2;
 
 public class Game {
     private final Player player1;

@@ -1,4 +1,4 @@
-package com.kuspanova.hard;
+package com.kuspanova.hard.hard1;
 
 public class Gallows {
     private final String word;
